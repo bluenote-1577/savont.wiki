@@ -14,7 +14,7 @@ We compared savont against unoise3 for ASV generation on a deeply sequenced ONT 
 </p>
 
 > [!TIP]
-> Unoise is very precise, but requires high coverage. Savont may produce a few false positives due to chimeras / poor polishing. Savont may also miss a few ASVs due to its fuzzy clustering technique.  
+> **Savont is far more sensitive than unoise at low coverage.** Unoise is very reliable at high coverage, both in terms of sensitivity and precision. 
 
 ### Perfect ASV (0 mismatch) detection probability as a function of sequencing depth
 
