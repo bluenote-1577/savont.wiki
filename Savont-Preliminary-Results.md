@@ -10,7 +10,7 @@ We compared savont against unoise3 for ASV generation on a deeply sequenced ONT 
 ### Precision vs sensitivity: how many false positive ASVs does savont produce?
 
 <p align='center'>
-<img width="70%" alt="precision_sensitivity_nm_0" src="https://github.com/user-attachments/assets/f5953f84-1d91-4f73-8fcb-b82003c1cf67" />
+<img width="80%" alt="precision_sensitivity_nm_0" src="https://github.com/user-attachments/assets/f5953f84-1d91-4f73-8fcb-b82003c1cf67" />
 </p>
 
 > [!TIP]
@@ -27,7 +27,7 @@ We compared savont against unoise3 for ASV generation on a deeply sequenced ONT 
 
 ### Species detection (i.e., detecting _at least one_ ASV for a species) as a function of sequencing depth
 <p align="center">
-<img width="70%" alt="species_detection_probability_vs_depth" src="https://github.com/user-attachments/assets/da891716-604b-44e3-839c-9ac307337dcb" />
+<img width="80%" alt="species_detection_probability_vs_depth" src="https://github.com/user-attachments/assets/da891716-604b-44e3-839c-9ac307337dcb" />
 </p>
 
 > [!TIP]
@@ -43,7 +43,7 @@ We then compared savont against Emu, a read-based taxonomic profiler. ASV calls 
 
 ### Savont and Emu have comparable abundances, but Emu has potential false-positive species calls
 <p align='center'>
-<img width="70%" alt="emu_vs_savont_zymo_species_abundance" src="https://github.com/user-attachments/assets/b099281d-c7e5-420a-965d-7d02345659aa" />
+<img width="80%" alt="emu_vs_savont_zymo_species_abundance" src="https://github.com/user-attachments/assets/b099281d-c7e5-420a-965d-7d02345659aa" />
 </p>
 
 > [!TIP]
@@ -55,6 +55,6 @@ We then compared savont against Emu, a read-based taxonomic profiler. ASV calls 
 
 ### Savont is relatively fast and efficient (40 threads)
 <p align='center'>
-<img width="40%" alt="emu_savont_performance_comparison" src="https://github.com/user-attachments/assets/a54a2f26-0286-421b-9cae-42b71e5ba4f4" />
+<img width="55%" alt="emu_savont_performance_comparison" src="https://github.com/user-attachments/assets/a54a2f26-0286-421b-9cae-42b71e5ba4f4" />
 </p>
 
