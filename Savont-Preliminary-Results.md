@@ -34,3 +34,25 @@ We compared savont against unoise3 for ASV generation on a deeply sequenced ONT 
 > The interpretation of these two figures is that even if savont misses a few ASVs, it always detects _at least one ASV_ per species. 
 >
 > In terms of species detection, savont is 100-1000x more sensitive than traditional ASV methods. 
+
+## Benchmark 2: Comparing savont to Emu for taxonomic profiling on Zymo Gut Microbiome Standard (D6331)
+
+We took [Zymo D6331 dataset](https://zymoresearch.eu/products/zymobiomics-gut-microbiome-standard?srsltid=AfmBOorj5_1B0DevJoNn3DgTq1ToCDNliMKvzkE0emmxPH5APO0-UEiK) that was recently sequenced by Oxford Nanopore Technologies [using their new primers](https://epi2me.nanoporetech.com/zymo_16s_2025.09/). 
+
+We then compared savont against Emu, a read-based taxonomic profiler. 
+
+### Savont and Emu have comparable abundances, but Emu has potential false-positive species calls
+<p align='center'>
+<img width="875" height="470" alt="emu_vs_savont_zymo_species_abundance" src="https://github.com/user-attachments/assets/b099281d-c7e5-420a-965d-7d02345659aa" />
+</p>
+
+> [!TIP]
+> The red labels indicate species that should not be present in the dataset. They are either present at low abundance due to contamination or erroneously called by Emu. These false positive species (e.g. Shigella) have similar 16S sequences to the actual present species, indicating probable misclassification. 
+>
+> Note: V. rogosae is in the community rather than V. parvula. However, their 16s sequences are similar, and the ASV is best classified as V. parvula according to Emu's database. BLASTN indeed gives the ASV as V. parvula. 
+
+### Savont is relatively fast and efficient (40 threads)
+<p align='center'>
+<img width="530" height="420" alt="emu_savont_performance_comparison" src="https://github.com/user-attachments/assets/a54a2f26-0286-421b-9cae-42b71e5ba4f4" />
+</p>
+
