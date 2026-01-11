@@ -58,3 +58,20 @@ We then compared savont against Emu, a read-based taxonomic profiler. ASV calls 
 <img width="55%" alt="emu_savont_performance_comparison" src="https://github.com/user-attachments/assets/a54a2f26-0286-421b-9cae-42b71e5ba4f4" />
 </p>
 
+## Benchmark 3 - How concordant are PacBio HiFi + unoise3 ASVs versus ONT + savont on real data?
+
+We compared unoise + PacBio HiFi 16S full-length amplicons to ONT + savont on three samples. These samples had uniform DNA extraction and library prep for both technologies.  
+
+On these datasets, ONT + savont gave 1.5x to over 10x the number of ASVs compared to HiFi + unoise. We aligned HiFi + unoise ASVs to ONT + savont and plotted the number of mismatches. 
+
+<p align='center'>
+<img width="65%" alt="zotu_asv_mismatch_distribution_barplot" src="https://github.com/user-attachments/assets/e3775f43-de08-4047-b70b-8164a0aba5c2" />
+
+<img width="65%" alt="zotu_asv_mismatch_distribution_histogram" src="https://github.com/user-attachments/assets/7e4c0150-5718-4dac-9666-f3e900ac42bf" />
+</p>
+
+
+> [!TIP]
+> This data shows that savont's ASVs are very similar to "gold standard" ASVs. 
+> 
+> The >= 1 mismatches can be either savont making an error, OR because savont recovers a very similar ASV (e.g., ASV A from a species) and unoise recovers a different ASV (e.g., ASV B from the same species). 
