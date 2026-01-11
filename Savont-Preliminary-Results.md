@@ -10,7 +10,7 @@ We compared savont against unoise3 for ASV generation on a deeply sequenced ONT 
 ### Precision vs sensitivity: how many false positive ASVs does savont produce?
 
 <p align='center'>
-<img width="80%" alt="precision_sensitivity_nm_0" src="https://github.com/user-attachments/assets/f5953f84-1d91-4f73-8fcb-b82003c1cf67" />
+<img width="85%" alt="precision_sensitivity_nm_0" src="https://github.com/user-attachments/assets/f5953f84-1d91-4f73-8fcb-b82003c1cf67" />
 </p>
 
 > [!TIP]
@@ -19,7 +19,7 @@ We compared savont against unoise3 for ASV generation on a deeply sequenced ONT 
 ### Perfect ASV (0 mismatch) detection probability as a function of sequencing depth
 
 <p align="center">
-<img width="70%" alt="detection_probability_vs_depth_nm_0" src="https://github.com/user-attachments/assets/19dbacad-2856-4888-a75e-0f1406f73265" />
+<img width="85%" alt="detection_probability_vs_depth_nm_0" src="https://github.com/user-attachments/assets/19dbacad-2856-4888-a75e-0f1406f73265" />
 </p>
 
 > [!TIP]
