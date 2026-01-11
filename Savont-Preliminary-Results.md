@@ -43,7 +43,7 @@ We then compared savont against Emu, a read-based taxonomic profiler. ASV calls 
 
 ### Savont and Emu have comparable abundances, but Emu has potential false-positive species calls
 <p align='center'>
-<img width="80%" alt="emu_vs_savont_zymo_species_abundance" src="https://github.com/user-attachments/assets/b099281d-c7e5-420a-965d-7d02345659aa" />
+<img width="95%" alt="emu_vs_savont_zymo_species_abundance" src="https://github.com/user-attachments/assets/b099281d-c7e5-420a-965d-7d02345659aa" />
 </p>
 
 > [!TIP]
