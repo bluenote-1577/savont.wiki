@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> The below benchmarks are out of date. They are not inaccurate, but please see [the bioRxiv preprint](https://www.biorxiv.org/content/10.64898/2026.05.26.727271v1) for newer figures. 
+
 ## Benchmark 1: ASV generation for Zymo Microbial Community Standard (D6300) ONT R10.4
 
 We compared savont against unoise3 for ASV generation on a deeply sequenced ONT R10.4 dataset with sup basecalling. 
